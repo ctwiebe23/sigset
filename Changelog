@@ -1,0 +1,3 @@
+260122  0.0.1 -- Project start
+        * signent.ts: Created initial implementation
+        * test/: Created simple unstructured tests
