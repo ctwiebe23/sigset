@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+        "declaration": true,
+        "target": "es6",
+        "moduleResolution": "classic"
+    },
+    "files": [
+        "./signent.ts"
+    ]
+}
