@@ -26,8 +26,9 @@ input.addEventListener("keydown", (event) => {
 document.body.appendChild(input)
 
 const people = signent.group("some-group")
+const people2 = signent.group("some-group")
 
-const box = people.join("lusaka")
+const box = people.join(() => "lusaka")
 const box2 = people.join(() => "scofflaw")
 
 people.onAttach(({container, getter, value}) => {
