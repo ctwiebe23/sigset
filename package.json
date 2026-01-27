@@ -1,11 +1,11 @@
 {
-  "name": "signent",
-  "version": "0.0.1",
+  "name": "sigset",
+  "version": "1.0.0",
   "description": "Simple signal library",
   "license": "MIT",
   "author": "C Wiebe",
   "type": "module",
-  "main": "signent.js",
+  "main": "sigset.js",
   "scripts": {
     "build": "tsc"
   },

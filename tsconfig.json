@@ -5,6 +5,6 @@
         "moduleResolution": "classic"
     },
     "files": [
-        "./signent.ts"
+        "./sigset.ts"
     ]
 }

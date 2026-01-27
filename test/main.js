@@ -1,14 +1,14 @@
-import * as signent from "../signent.js"
+import * as sigset from "../sigset.js"
 
-const message = signent.signal("message")
+const message = sigset.signal("message")
 
-const also = signent.signal("message")
+const also = sigset.signal("message")
 
 console.info(message === also)
 
 message.listen((data, self) => {
     if (data === "STOP!") {
-        console.info("stopping...")
+        console.warn("stopping...")
         self.abort()
     } else {
         console.info(data)
@@ -25,10 +25,12 @@ input.addEventListener("keydown", (event) => {
 })
 document.body.appendChild(input)
 
-const people = signent.group("some-group")
-const people2 = signent.group("some-group")
+const people = sigset.group("people")
+const people2 = sigset.group("people")
 
-const box = people.join(() => "lusaka")
+console.info(people == people2)
+
+const box = people.join("lusaka")
 const box2 = people.join(() => "scofflaw")
 
 people.onAttach(({container, getter, value}) => {
@@ -37,6 +39,8 @@ people.onAttach(({container, getter, value}) => {
 people.onDetach(({container, getter, value}) => {
     console.info(value + " left")
 })
+
+console.info(people.values())
 
 document.body.appendChild(box)
 document.body.appendChild(box2)

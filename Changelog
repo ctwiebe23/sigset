@@ -1,3 +1,5 @@
+260126	1.0.0 -- Named and published project
+	* *: Documentation, initial release
 260122  0.0.1 -- Project start
-	* signent.ts: Created initial implementation
+	* sigset.ts: Created initial implementation
 	* test/: Created simple unstructured tests
